@@ -38,10 +38,10 @@
     "@workspace/config-eslint": "workspace:*",
     "@workspace/config-typescript": "workspace:*",
     "jsdom": "^26.1.0",
-    "postcss": "^8.4.47",
+    "postcss": "^8.5.10",
     "tailwindcss": "^4.2.4",
     "typescript": "5.8.3",
-    "vitest": "^4.0.18"
+    "vitest": "^3.2.6"
   },
   "packageManager": "pnpm@10.15.1"
 }
